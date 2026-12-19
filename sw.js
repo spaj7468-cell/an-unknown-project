@@ -1,6 +1,8 @@
 /* An Unknown Project — офлайн-кэш */
-var CACHE = 'unknown-v1';
-var CORE = ['./', './index.html', './css/qkc-core.css', './css/tokens.css', './css/main.css', './css/hierarchy.css', './css/brand.css', './js/app.js', './js/qkc-core.js', './manifest.webmanifest', './assets/favicon.png', './assets/icon-192.png'];
+var CACHE = 'unknown-v2';
+var CORE = ['./', './index.html', './css/qkc-core.css', './css/tokens.css', './css/main.css', './css/hierarchy.css', './css/brand.css', './js/app.js', './js/qkc-core.js', './manifest.webmanifest', './assets/favicon.png', './assets/icon-192.png',
+            './new-year.js', './new-year.css'
+];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));
 });
