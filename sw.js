@@ -1,5 +1,5 @@
 /* An Unknown Project — офлайн-кэш */
-var CACHE = 'unknown-v2';
+var CACHE = 'unknown-v3';
 var CORE = ['./', './index.html', './css/qkc-core.css', './css/tokens.css', './css/main.css', './css/hierarchy.css', './css/brand.css', './js/app.js', './js/qkc-core.js', './manifest.webmanifest', './assets/favicon.png', './assets/icon-192.png',
             './new-year.js', './new-year.css'
 ];
